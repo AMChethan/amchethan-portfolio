@@ -322,6 +322,15 @@ document.addEventListener('DOMContentLoaded', () => {
 • 🚀 **Hands-on Impact:** Junior Software Engineer at NavaBharath Technologies (engineering MediUnify healthcare platforms) and Java Full Stack Intern at QSpiders, combined with the "Seva Sadhaka" leadership award at Youth for Seva NGO.`
     },
     {
+      keywords: ['resolveiq', 'itsm', 'ticket', 'triage', 'rag', 'ollama', 'flyway', 'postgresql', 'spring ai'],
+      response: `🎫 **ResolveIQ – AI Enterprise IT Support & Ticket Management Platform:**
+• **Core Purpose:** Full-stack enterprise ITSM platform combining strict role-based ticket lifecycle management (EMPLOYEE, SUPPORT_ENGINEER, ADMIN) with asynchronous AI ticket triage and Smart Engineer Assignment.
+• **Tech Stack:** **Java 17, Spring Boot 4.2, Spring Security (JWT), PostgreSQL, Flyway, Spring AI (Ollama), and React 19 + Vite**.
+• **Fault-Tolerant Async AI & RAG:** Tickets commit to PostgreSQL before async AI triage runs via **Ollama (llama3.2)**; includes a **RAG Knowledge Assistant** powered by **nomic-embed-text** vector embeddings with graceful keyword fallback.
+• **Security & Testing:** Stateless JWT auth with server-side logout token revocation, plus automated backend (JUnit/H2) and frontend (Vitest + Oxlint) test suites.
+• **Repository:** [https://github.com/AMChethan/ResolveIQ](https://github.com/AMChethan/ResolveIQ)`
+    },
+    {
       keywords: ['bugbuster', 'ide', 'deepseek', 'fault', 'patch', 'sbfl', 'error detection'],
       response: `🛠️ **BugBuster IDE Technical Architecture:**
 • **Core Purpose:** An AI-powered multi-language web-based code editor with execution, error detection, and automated correction capabilities.
@@ -354,9 +363,9 @@ document.addEventListener('DOMContentLoaded', () => {
 • **CS Fundamentals:** Data Structures, OOP, DBMS, Operating Systems
 • **Backend:** Spring Boot, REST APIs, JDBC, FastAPI, Node.js, Express.js
 • **Web Development:** React, HTML5, CSS3, Modern UI/UX
-• **Databases:** MySQL, SQL
-• **Tools:** Git, Docker, VS Code, Eclipse
-• **AI/ML:** Generative AI & LLM fundamentals, code-generation model integration, DeepSeek Coder 1.3B, NLP
+• **Databases:** PostgreSQL, MySQL, SQL, Flyway Migrations
+• **Tools:** Git, Docker, VS Code, Eclipse, Vitest
+• **AI/ML:** Spring AI (Ollama), RAG & Vector Embeddings, DeepSeek Coder 1.3B, Generative AI & LLM integration, NLP
 • **Soft Skills:** Problem Solving, Analytical Thinking, Team Collaboration, Quick Learner, Good Communication`
     },
     {
@@ -631,7 +640,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (bestMatch && highestScore > 0) {
         appendTerminalMessage('ai', bestMatch.response);
       } else {
-        appendTerminalMessage('ai', `I analyzed your query: "${queryText}".\n\n• 🎓 **Chethan's Overview:** Computer Science Engineer (8.7 CGPA) with expertise in Java, Spring Boot, React, FastAPI, DeepSeek Coder 1.3B AI integration, and Docker.\n• 🏥 **Active Role:** Junior Software Engineer at NavaBharath Technologies engineering MediUnify healthcare platform.\n• 💡 **Try asking:** "BugBuster IDE", "MediUnify tech stack", "Why hire Chethan", or "Technical Arsenal", or paste any **Job Description** to get an instant candidate match percentage!`);
+        appendTerminalMessage('ai', `I analyzed your query: "${queryText}".\n\n• 🎓 **Chethan's Overview:** Computer Science Engineer (8.7 CGPA) with expertise in Java, Spring Boot, React, FastAPI, DeepSeek Coder 1.3B AI integration, and Docker.\n• 🏥 **Active Role:** Junior Software Engineer at NavaBharath Technologies engineering MediUnify healthcare platform.\n• **💡 Try asking:** "ResolveIQ architecture", "BugBuster IDE", "MediUnify tech stack", "Why hire Chethan", or "Technical Arsenal", or paste any **Job Description** to get an instant candidate match percentage!`);
       }
     }, 400);
   }
